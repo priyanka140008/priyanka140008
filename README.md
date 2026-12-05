@@ -1,5 +1,4 @@
-<p align="center">
-  <img scr="./banner.png" width="100%">
+<![logo](https://github.com/priyanka140008/priyanka140008/blob/main/banner2.png.jpeg)
 <h1 align="center">Hi 👋, I'm Priyanka Mulawad</h1>
 <h2 align="center"> ✨welcome to my GitHub profile !✨ <h2/>
 <h3 align="left">🎓 I'M  First-Year Engineering Student (CSE ) <br/>📫 Aspiring Software Developer <br/>💻 who recently started coding journey from zero programming background.</h3> <br/><br/>
