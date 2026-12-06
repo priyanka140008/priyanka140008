@@ -6,7 +6,7 @@
 - <h2>🌱 I’m currently learning <h2/> <br/> - 💻 C Programming <br/> - 🌐 HTML <br/> - 🖥️ Git & GitHub <br/> - 📚 Programming Fundamentals <br/><br/>
 - <h2>🎯 My Goals <h2/> <br/> - Build a strong foundation in programming. <br/> - Improve my problem-solving skills. <br/>- Learn new technologies and programming languages.<br/> - Work on real-world projects. <br/> - Become a skilled software developer. <br/><br/>
 
-- <h2>📫 How to reach me<h2/>  <h4> **mulawadpriyanka@gmail.com**<h4/><br/><br/>
+  -<h2>📫 How to reach me<h2/>  <h4> **mulawadpriyanka@gmail.com**<h4/><br/>
 -<h2> 🎓 I believe that 🎓 <h2/>  <br/><h4> every expert was once a beginner, and I'm here to learn, explore, build, and grow one step at a time! 🚀🚀🚀🚀<h4/><br/><br/>
 
 - <h2>✨ My Philosophy <h2/>  <br/><h4>"Don't compare your beginning with someone else's journey. <br/> Keep learning, keep building, and trust the process."<br/> This is just the beginning of my coding journey. Let's grow together!🌻🌻🌻🌻<h4/><br/><br/>
